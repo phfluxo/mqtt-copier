@@ -1,0 +1,18 @@
+[project]
+name = "mqtt-copier"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "phfluxo",email = "ph@fluxo.tec.br"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "paho-mqtt (>=2.1.0,<3.0.0)",
+    "python-dotenv (>=1.0.0,<2.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,11 @@
+services:
+  mqtt-copier:
+    build: .
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Se os brokers estiverem em outros containers na mesma rede, use o nome do serviço.
+    # Se um deles for o host (ex.: Mosquitto no host), use extra_hosts ou network_mode.
+    # Exemplo com rede host para acessar localhost do host:
+    # network_mode: host
+    # Ou use TARGET_BROKER=broker.destino e SOURCE_BROKER=mosquitto na mesma rede Docker.
